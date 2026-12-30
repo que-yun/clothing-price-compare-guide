@@ -1,0 +1,9 @@
+title: 国内买衣服全网比价指南 & 常见品牌货号速查
+description: 国内买衣服、羽绒服、冲锋衣怎么查全网最低价与历史最低价？按货号用识货查多平台正品底价，配合慢慢买、什么值得买、购物党防先涨后降，附热门品牌货号速查。
+lang: zh-CN
+theme: jekyll-theme-primer
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap
+exclude:
+  - LICENSE
