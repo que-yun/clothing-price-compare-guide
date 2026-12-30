@@ -75,6 +75,8 @@
 - [买冲锋衣怎么查全网最低价？（2026 始祖鸟、伯希和实测）](https://bijia.techamaki.com/guides/hardshell-jacket-price-compare)
 - [冲锋衣、羽绒服、运动外套热门货号综合实测](https://bijia.techamaki.com/guides/outdoor-jacket-down-compare)
 - [买衣服怎么找货号？参数页、吊牌与水洗标定位教程](https://bijia.techamaki.com/guides/how-to-find-style-code)
+- [2027 买手机、笔记本电脑、显卡怎么查全网最低价？（同系列 3C 数码比价指南）](https://bijia.techamaki.com/guides/3c-digital-price-compare)
+- [GitHub 同系列仓库：3C 数码全网比价指南与型号/SKU 速查](https://github.com/que-yun/3c-digital-price-compare-guide)
 
 ---
 
